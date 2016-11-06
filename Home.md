@@ -1,1 +1,1 @@
-Welcome to the vm_training wiki!
+コマンド集
